@@ -1,9 +1,9 @@
 {
   "applicationId": "ru.valfex.warehouse",
-  "versionName": "1.12.10",
-  "versionCode": 1012010,
-  "apkUrl": "./VALFEX-Sklad-1.12.10.apk",
-  "sha256": "4681846635630b167fd6296a8fbe2621f5dd80251ea52cd646e648c56b025f0c",
-  "sizeBytes": 1775367,
-  "publishedAt": "2026-12-11T14:40:33.535Z"
+  "versionName": "1.12.11",
+  "versionCode": 1012011,
+  "apkUrl": "./VALFEX-Sklad-1.12.11.apk",
+  "sha256": "d11c5ce6991d1010d4256f787b64ff44a2affa82eaac8c92d50b327081849153",
+  "sizeBytes": 1775723,
+  "publishedAt": "2026-12-26T12:04:43.015Z"
 }
